@@ -1,6 +1,6 @@
 # Sebastian-DevIA
 
-# 👋 Hola, soy Sebastián Miranda
+# 👋 Hola, soy Sebastian Miranda
 
 ## 🚀 Sobre mí
 
