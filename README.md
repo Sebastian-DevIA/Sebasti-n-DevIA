@@ -1,196 +1,153 @@
-# Sebastian-DevIA
 
-# 👋 Hola, soy Sebastian Miranda
+<div align="center">
+
+# 👨‍💻 Sebastián Miranda
+
+### Systems Engineering Student | Software Developer | AI & Cloud Enthusiast
+
+**Construyendo soluciones de software con inteligencia artificial, automatización y tecnologías cloud.**
+
+Bogotá, Colombia 🇨🇴
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sebastian-DevIA)
+[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+
+</div>
+
+---
 
 ## 🚀 Sobre mí
 
-Soy estudiante de sexto semestre de Ingeniería de Sistemas en Bogotá, Colombia 🇨🇴.
+Soy estudiante de Ingeniería de Sistemas y desarrollador enfocado en la construcción de aplicaciones, plataformas digitales, automatizaciones y soluciones impulsadas por inteligencia artificial.
 
-Actualmente estoy construyendo **ArcaOexdi**, un proyecto empresarial enfocado en el desarrollo de soluciones tecnológicas inteligentes, donde combino desarrollo de software, inteligencia artificial, automatización de procesos y creación de plataformas digitales para ayudar a personas y empresas a optimizar sus operaciones.
+Trabajo integrando desarrollo frontend y backend, infraestructura cloud, herramientas de terminal y agentes de IA dentro de flujos de desarrollo modernos.
 
-Mi objetivo es crear tecnología útil, escalable y orientada a resolver problemas reales mediante el uso estratégico de la inteligencia artificial.
+Me interesa especialmente la arquitectura de software, la automatización inteligente, los sistemas escalables y la creación de productos tecnológicos con utilidad real.
 
----
-
-## 🏢 ArcaWSD
-
-**ArcaOexdi** es una iniciativa enfocada en:
-
-* Desarrollo de software a la medida.
-* Desarrollo de páginas web.
-* Automatización de procesos.
-* Integración de inteligencia artificial.
-* Agentes inteligentes.
-* Sistemas empresariales.
-* Soluciones digitales escalables.
-
-🌐 Sitio web:
-
-[www.arcaoexdi.com](http://www.arcaoexdi.com)
-
-📱 Redes sociales:
-
-* Facebook: ARCA OEXDI
-* Instagram: @arcaoexdi_sebastianseo
-* TikTok: @arcaoexdi.com
+**Mi enfoque:** entender el problema, diseñar la solución, construir, probar y mejorar continuamente.
 
 ---
 
-## 💻 Stack Tecnológico
+## 🧩 Developer Dashboard
 
-### Lenguajes
-
-* Python
-* JavaScript
-* HTML5
-* CSS3
-
-### Frontend
-
-* Astro
-* Tailwind CSS
-* Bootstrap
-
-### Backend
-
-* Django
-* FastAPI
-
-### Ciencia de Datos e IA
-
-* Pandas
-* Jupyter Notebook
-* Entrenamiento y procesamiento de datos
-* Automatización con IA
-* Agentes Inteligentes
-
-### Automatización
-
-* N8N
-* Make
-
-### DevOps y Hosting
-
-* Git
-* GitHub
-* Hostinger
-* Despliegues automáticos
+| Área | Tecnologías y herramientas |
+|:---|:---|
+| **Lenguajes** | Python · JavaScript · HTML5 · CSS3 |
+| **Frontend** | Astro · Tailwind CSS · Bootstrap |
+| **Backend** | Django · FastAPI · APIs REST |
+| **Cloud & Infrastructure** | Cloudflare · Workers · DNS · Despliegues |
+| **IA & LLMs** | Claude · ChatGPT · Ollama · Modelos locales |
+| **AI Coding Agents** | Claude Code · Codex · Antigravity · OpenCode |
+| **Automatización** | n8n · Make · Agentes inteligentes |
+| **Data & Analysis** | Pandas · Jupyter Notebook |
+| **Control de versiones** | Git · GitHub |
+| **Entornos de desarrollo** | Linux · Windows · WSL · Terminal · Bash |
+| **Multimedia** | OBS Studio |
 
 ---
 
-## 🤖 Mi forma de trabajar con Inteligencia Artificial
+## 🤖 Inteligencia Artificial & Agentic Development
 
-Utilizo la IA como una herramienta estratégica dentro de mi proceso de desarrollo.
+La inteligencia artificial forma parte de mi flujo de desarrollo. Utilizo diferentes modelos, agentes y herramientas para investigar, diseñar, programar, analizar y optimizar soluciones tecnológicas.
 
-Mi metodología consiste en:
+### AI Ecosystem
 
-### 1. Diseño de Arquitectura
+| Herramienta | Aplicación |
+|:---|:---|
+| **Claude & Claude Code** | Desarrollo asistido, agentes, Skills y automatización de tareas. |
+| **ChatGPT & Codex** | Análisis, arquitectura, programación y ejecución de tareas de desarrollo. |
+| **Google Antigravity** | Entornos de desarrollo asistidos por agentes. |
+| **OpenCode** | Desarrollo mediante agentes y modelos de IA. |
+| **Ollama** | Ejecución y experimentación con modelos de lenguaje locales. |
 
-Antes de escribir código, construyo:
+### Mi metodología
 
-* README del proyecto.
-* Documentación funcional.
-* Arquitectura técnica.
-* Estructura de carpetas.
-* Requerimientos.
+- Diseño de arquitectura y planificación técnica.
+- Documentación de requerimientos y contratos API.
+- Context Engineering para agentes de IA.
+- Uso de Skills, herramientas y agentes especializados.
+- Desarrollo iterativo y revisión de código.
+- Pruebas, depuración y validación de resultados.
 
-### 2. Contexto para Agentes
-
-Posteriormente creo la documentación específica para agentes de IA, definiendo:
-
-* Roles.
-* Responsabilidades.
-* Restricciones.
-* Objetivos.
-* Flujo de trabajo.
-
-### 3. Desarrollo Guiado
-
-Una vez existe una arquitectura clara:
-
-* Superviso cada decisión técnica.
-* Delego tareas específicas a agentes.
-* Verifico resultados.
-* Refino iterativamente cada componente.
-
-No permito que la IA tome decisiones sin supervisión; la utilizo como un acelerador de productividad manteniendo siempre el control arquitectónico y estratégico del proyecto.
+**La IA acelera mi desarrollo; el criterio técnico, la arquitectura y la supervisión siguen siendo fundamentales.**
 
 ---
 
-## 🧠 Filosofía de Desarrollo
+## ⚙️ Entornos & DevOps
 
-Me interesa especialmente el desarrollo basado en:
+Tengo interés y experiencia trabajando con herramientas y entornos necesarios para desarrollar, administrar y desplegar soluciones tecnológicas.
 
-* Arquitecturas escalables.
-* Sistemas inteligentes.
-* Automatización empresarial.
-* Desarrollo asistido por IA.
-* Agent-Teams con Claude.
-* Vibe-Coding.
-* Productividad mediante agentes especializados.
-
-Trabajo principalmente utilizando:
-
-* ChatGPT para diseño estratégico, análisis y construcción de prompts.
-* Claude Code para ejecución y desarrollo asistido.
-* Agentes especializados para tareas específicas dentro de proyectos complejos.
+- Manejo de sistemas operativos Linux y Windows.
+- Uso de terminal, Bash y entornos WSL.
+- Administración de repositorios con Git y GitHub.
+- Configuración de dominios y servicios DNS.
+- Desarrollo y despliegue en Cloudflare Workers.
+- Integración de servicios y APIs.
+- Gestión de entornos de desarrollo y dependencias.
 
 ---
 
-## 📚 Intereses
+## 🔭 Actualmente enfocado en
 
-Además del desarrollo de software, me apasiona:
-
-* Inteligencia Artificial.
-* Automatización.
-* Emprendimiento tecnológico.
-* Arquitectura de software.
-* Lectura.
-* Aprendizaje continuo.
-* Ejercicio físico.
-* Innovación tecnológica.
+- Desarrollo de plataformas SaaS.
+- Arquitecturas de software escalables.
+- Integración de inteligencia artificial en aplicaciones.
+- Sistemas multiagente y automatización.
+- Modelos de IA locales y cloud.
+- Infraestructura y despliegues con Cloudflare.
+- Ingeniería de software y buenas prácticas.
 
 ---
 
-## 📂 Sobre este repositorio
+## 📊 GitHub Overview
 
-Este perfil reúne proyectos relacionados con:
+<div align="center">
 
-* Software empresarial.
-* Herramientas inteligentes.
-* Sistemas web.
-* Automatizaciones.
-* Agentes de IA.
-* Proyectos experimentales.
-* Soluciones de emprendimiento.
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sebastian-DevIA&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-Si alguno de estos proyectos puede ayudarte, eres libre de explorarlo, estudiarlo y utilizarlo como referencia para tu aprendizaje.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastian-DevIA&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=Sebastian-DevIA&theme=tokyonight&hide_border=true)
+
+</div>
 
 ---
 
-## 🤝 Colaboraciones y Servicios
+## 📂 Proyectos
 
-Si necesitas apoyo en:
+En este perfil encontrarás desarrollos y experimentos relacionados con:
 
-* Desarrollo web.
-* Software a medida.
-* Automatización.
-* Integraciones con IA.
-* Arquitectura de software.
-* Agentes inteligentes.
-
-Puedes contactarme a través de las redes sociales de Arca Oexdi o mediante el formulario de contacto disponible en el sitio web.
+- Aplicaciones y plataformas web.
+- Software empresarial y soluciones SaaS.
+- Integraciones con inteligencia artificial.
+- Automatización de procesos.
+- Herramientas y experimentos tecnológicos.
+- Arquitecturas y soluciones de software.
 
 ---
 
-## ✝️ Mi fundamento
+## 🎯 Mi visión
 
-Creo que el conocimiento, la disciplina y la tecnología son herramientas poderosas cuando se utilizan con propósito.
+Mi objetivo es evolucionar constantemente como ingeniero y desarrollador, combinando fundamentos sólidos de ingeniería de software con las nuevas posibilidades de la inteligencia artificial.
 
-Mi trabajo, mis proyectos y mis metas están guiados por mi fe en Dios Padre, Jesucristo y el Espíritu Santo, procurando actuar con integridad, responsabilidad y servicio hacia los demás.
-
-> "Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres." — Colosenses 3:23
+Creo en construir tecnología que resuelva problemas reales, genere valor y tenga un propósito.
 
 ---
+
+<div align="center">
+
+### ✝️ Fe, conocimiento y propósito.
+
+*"Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres."*
+
+**Colosenses 3:23**
+
+<br/>
 
 ⭐ Gracias por visitar mi perfil.
+
+</div>
