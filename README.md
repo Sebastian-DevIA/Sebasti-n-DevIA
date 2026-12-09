@@ -1,153 +1,49 @@
+# Sebastián Miranda
 
-<div align="center">
+**Desarrollador de software con foco en backend, automatización e IA aplicada**  
+Bogotá, Colombia · Estudiante de Ingeniería de Sistemas en la CUN
 
-# 👨‍💻 Sebastián Miranda
+[Portafolio web](https://00-web-cv.portafolio-sebastian.workers.dev/) · [Proyectos y demos](https://00-web-cv.portafolio-sebastian.workers.dev/#proyectos) · [Contacto](https://00-web-cv.portafolio-sebastian.workers.dev/#contacto)
 
-### Systems Engineering Student | Software Developer | AI & Cloud Enthusiast
+Construyo aplicaciones web y APIs, conecto servicios y automatizo tareas repetitivas. En Aktituk trabajé en desarrollo full-stack, integraciones y despliegues. En Bigssia colaboro en el desarrollo y la arquitectura de un CRM que atiende por WhatsApp con IA.
 
-**Construyendo soluciones de software con inteligencia artificial, automatización y tecnologías cloud.**
+## Proyectos seleccionados
 
-Bogotá, Colombia 🇨🇴
+| Proyecto | Qué construí o aporté |
+| --- | --- |
+| [Bigssia](https://00-web-cv.portafolio-sebastian.workers.dev/#proyecto-bigssia) | Colaboré en el desarrollo y la arquitectura del CRM de Arca Oexdi. El flujo de WhatsApp está en producción y deriva la conversación a una persona cuando hace falta. El producto usa TypeScript, Hono, React y Cloudflare Workers. |
+| [Bóveda](https://00-web-cv.portafolio-sebastian.workers.dev/#proyecto-gestor-contrasenas) | Diseñé y desarrollé una aplicación personal para organizar mis credenciales. Uso Cloudflare Workers y Cloudflare Access. En el portafolio se pueden ver la pantalla de acceso y el panel con datos ficticios. |
+| [Portafolio web](https://00-web-cv.portafolio-sebastian.workers.dev/) | Construí mi hoja de vida web con Astro, TypeScript y CSS. Incluye una presentación 3D, temas claro y oscuro, pruebas del sitio estático y despliegue en Cloudflare. |
+| [Arca Oexdi](https://arcaoexdi.com/) | Desarrollé y mantuve el sitio público. Configuré el despliegue continuo de GitHub a Hostinger y automaticé tareas de publicación de contenido. |
 
-<br/>
+También he desarrollado **flujos con n8n** para clasificar datos, generar contenido y atender consultas, integrando las APIs de Claude y OpenAI con webhooks. En **visión por computador** he hecho prototipos de detección y clasificación con OpenCV, Keras y Roboflow.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sebastian-DevIA)
-[![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+## Mi stack
 
-</div>
+| Área | Tecnologías que uso | Para qué |
+| --- | --- | --- |
+| **Frontend** | JavaScript, TypeScript, HTML, CSS, React, Astro y Tailwind CSS | Interfaces, páginas públicas y componentes interactivos. |
+| **Backend y datos** | Python, FastAPI, Django, Node.js, SQL, PostgreSQL y MySQL | APIs REST, lógica de negocio y persistencia. |
+| **Automatización e integraciones** | n8n, Make, Apps Script, APIs REST y webhooks | Conectar servicios, mover datos y automatizar tareas operativas. |
+| **IA aplicada** | Claude, OpenAI, Gemini, Google AI Studio, OpenRouter y Ollama | Integrar modelos en aplicaciones, probar agentes y explorar modelos locales. |
+| **Visión y análisis** | OpenCV, TensorFlow, Keras, Roboflow, Pandas, NumPy y Jupyter | Preparar datos, trabajar con imágenes y validar prototipos. |
+| **Despliegue** | GitHub Actions, Docker, Linux, Cloudflare Workers, Vercel, Railway y Hostinger | Probar cambios, publicar aplicaciones y administrar entornos. |
 
----
+## Herramientas de mi flujo de trabajo
 
-## 🚀 Sobre mí
+- **Código y diagnóstico.** VS Code, Git, GitHub, Bash y terminal en Linux, Windows o WSL. Para una prueba local de un webhook, uso ngrok o el reenvío de puertos de VS Code.
+- **Diseño y coordinación.** Lucidchart y draw.io para diagramar flujos. ClickUp, Slack y Google Workspace para organizar y coordinar trabajo.
+- **Asistencia de desarrollo.** Claude Code, Codex, OpenCode y Google Antigravity para explorar soluciones, revisar cambios y documentar decisiones.
+- **Otras herramientas con las que he trabajado.** Angular, Bootstrap y WordPress para web. Supabase, Neon y Redis Cloud para datos. Stripe para pagos y Reenviar para correo. Canva, Filmora y OBS Studio para material visual y demos.
 
-Soy estudiante de Ingeniería de Sistemas y desarrollador enfocado en la construcción de aplicaciones, plataformas digitales, automatizaciones y soluciones impulsadas por inteligencia artificial.
+## Cómo trabajo
 
-Trabajo integrando desarrollo frontend y backend, infraestructura cloud, herramientas de terminal y agentes de IA dentro de flujos de desarrollo modernos.
+Empiezo por entender qué necesita la persona que usará el producto. Dibujo el flujo, defino las interfaces entre sistemas y construyo en entregas pequeñas. Antes de publicar, pruebo los recorridos críticos. Cuando uso agentes de código, les doy contexto y criterios de aceptación, y reviso lo que proponen antes de integrarlo.
 
-Me interesa especialmente la arquitectura de software, la automatización inteligente, los sistemas escalables y la creación de productos tecnológicos con utilidad real.
+## Aprendizaje e intereses
 
-**Mi enfoque:** entender el problema, diseñar la solución, construir, probar y mejorar continuamente.
+Además de Ingeniería de Sistemas, aprendo de forma autónoma con Platzi, Udemy, documentación técnica y recursos de Cisco, IBM y Anthropic. Me interesa profundizar en arquitectura de software, agentes de IA y automatización.
 
----
+Fuera del código estudio los mercados bursátiles y el comercio electrónico, incluido el dropshipping.
 
-## 🧩 Developer Dashboard
-
-| Área | Tecnologías y herramientas |
-|:---|:---|
-| **Lenguajes** | Python · JavaScript · HTML5 · CSS3 |
-| **Frontend** | Astro · Tailwind CSS · Bootstrap |
-| **Backend** | Django · FastAPI · APIs REST |
-| **Cloud & Infrastructure** | Cloudflare · Workers · DNS · Despliegues |
-| **IA & LLMs** | Claude · ChatGPT · Ollama · Modelos locales |
-| **AI Coding Agents** | Claude Code · Codex · Antigravity · OpenCode |
-| **Automatización** | n8n · Make · Agentes inteligentes |
-| **Data & Analysis** | Pandas · Jupyter Notebook |
-| **Control de versiones** | Git · GitHub |
-| **Entornos de desarrollo** | Linux · Windows · WSL · Terminal · Bash |
-| **Multimedia** | OBS Studio |
-
----
-
-## 🤖 Inteligencia Artificial & Agentic Development
-
-La inteligencia artificial forma parte de mi flujo de desarrollo. Utilizo diferentes modelos, agentes y herramientas para investigar, diseñar, programar, analizar y optimizar soluciones tecnológicas.
-
-### AI Ecosystem
-
-| Herramienta | Aplicación |
-|:---|:---|
-| **Claude & Claude Code** | Desarrollo asistido, agentes, Skills y automatización de tareas. |
-| **ChatGPT & Codex** | Análisis, arquitectura, programación y ejecución de tareas de desarrollo. |
-| **Google Antigravity** | Entornos de desarrollo asistidos por agentes. |
-| **OpenCode** | Desarrollo mediante agentes y modelos de IA. |
-| **Ollama** | Ejecución y experimentación con modelos de lenguaje locales. |
-
-### Mi metodología
-
-- Diseño de arquitectura y planificación técnica.
-- Documentación de requerimientos y contratos API.
-- Context Engineering para agentes de IA.
-- Uso de Skills, herramientas y agentes especializados.
-- Desarrollo iterativo y revisión de código.
-- Pruebas, depuración y validación de resultados.
-
-**La IA acelera mi desarrollo; el criterio técnico, la arquitectura y la supervisión siguen siendo fundamentales.**
-
----
-
-## ⚙️ Entornos & DevOps
-
-Tengo interés y experiencia trabajando con herramientas y entornos necesarios para desarrollar, administrar y desplegar soluciones tecnológicas.
-
-- Manejo de sistemas operativos Linux y Windows.
-- Uso de terminal, Bash y entornos WSL.
-- Administración de repositorios con Git y GitHub.
-- Configuración de dominios y servicios DNS.
-- Desarrollo y despliegue en Cloudflare Workers.
-- Integración de servicios y APIs.
-- Gestión de entornos de desarrollo y dependencias.
-
----
-
-## 🔭 Actualmente enfocado en
-
-- Desarrollo de plataformas SaaS.
-- Arquitecturas de software escalables.
-- Integración de inteligencia artificial en aplicaciones.
-- Sistemas multiagente y automatización.
-- Modelos de IA locales y cloud.
-- Infraestructura y despliegues con Cloudflare.
-- Ingeniería de software y buenas prácticas.
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sebastian-DevIA&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Sebastian-DevIA&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Sebastian-DevIA&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## 📂 Proyectos
-
-En este perfil encontrarás desarrollos y experimentos relacionados con:
-
-- Aplicaciones y plataformas web.
-- Software empresarial y soluciones SaaS.
-- Integraciones con inteligencia artificial.
-- Automatización de procesos.
-- Herramientas y experimentos tecnológicos.
-- Arquitecturas y soluciones de software.
-
----
-
-## 🎯 Mi visión
-
-Mi objetivo es evolucionar constantemente como ingeniero y desarrollador, combinando fundamentos sólidos de ingeniería de software con las nuevas posibilidades de la inteligencia artificial.
-
-Creo en construir tecnología que resuelva problemas reales, genere valor y tenga un propósito.
-
----
-
-<div align="center">
-
-### ✝️ Fe, conocimiento y propósito.
-
-*"Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres."*
-
-**Colosenses 3:23**
-
-<br/>
-
-⭐ Gracias por visitar mi perfil.
-
-</div>
+> «Y todo lo que hagáis, hacedlo de corazón, como para el Señor y no para los hombres». — Colosenses 3:23
