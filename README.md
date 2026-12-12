@@ -27,7 +27,7 @@ También he desarrollado **flujos con n8n** para clasificar datos, generar conte
 | Sep 2026 – hoy | Agente de Service Desk | SONDA · soporte a Cruz Verde (Chile): InvGate, CA Service Desk, SSH y diagnóstico de red |
 | 2024 – hoy | Fundador y desarrollador | Arca Oexdi · proyecto de emprendimiento (Bigssia, sitios web, automatizaciones con n8n) |
 | Ago 2024 – Ago 2026 | Desarrollador Senior | Aktituk S.A.S · full-stack, DevOps, integraciones y visión artificial |
-| Jul 2023 – Jul 2024 | Auxiliar administrativo y soporte TI | Hotel Isis Confort |
+| Jul 2023 – Jul 2024 | Soporte técnico, datos y marketing digital | Hotel Isis Confort |
 
 ## Mi stack
 
