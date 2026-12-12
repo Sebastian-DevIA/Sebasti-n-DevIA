@@ -1,22 +1,33 @@
 # Sebastián Miranda
 
-**Desarrollador de software con foco en backend, automatización e IA aplicada**  
-Bogotá, Colombia · Estudiante de Ingeniería de Sistemas en la CUN
+**Desarrollador full-stack · Automatización e IA aplicada**  
+Bogotá, Colombia · Ingeniería de Sistemas en la CUN (en pausa, paso a 7.º semestre)
 
-[Portafolio web](https://00-web-cv.portafolio-sebastian.workers.dev/) · [Proyectos y demos](https://00-web-cv.portafolio-sebastian.workers.dev/#proyectos) · [Contacto](https://00-web-cv.portafolio-sebastian.workers.dev/#contacto)
+[Portafolio web](https://00-web-cv.portafolio-sebastian.workers.dev/) · [Proyectos y demos](https://00-web-cv.portafolio-sebastian.workers.dev/#proyectos) · [LinkedIn](https://www.linkedin.com/in/sebastian-miranda-forigua-aba5a3209/) · [Contacto](https://00-web-cv.portafolio-sebastian.workers.dev/#contacto)
 
-Construyo aplicaciones web y APIs, conecto servicios y automatizo tareas repetitivas. En Aktituk trabajé en desarrollo full-stack, integraciones y despliegues. En Bigssia colaboro en el desarrollo y la arquitectura de un CRM que atiende por WhatsApp con IA.
+Construyo aplicaciones web y APIs, conecto servicios y automatizo tareas repetitivas. En Aktituk fui Desarrollador Senior: desarrollo full-stack, integraciones y despliegues. En Arca Oexdi, mi proyecto de emprendimiento, diseño y desarrollo Bigssia, un CRM que atiende por WhatsApp con IA.
+
+**Ahora mismo:** Agente de Service Desk en SONDA, dando soporte de TI y redes a Cruz Verde (Chile), mientras sigo construyendo Bigssia.
 
 ## Proyectos seleccionados
 
 | Proyecto | Qué construí o aporté |
 | --- | --- |
-| [Bigssia](https://00-web-cv.portafolio-sebastian.workers.dev/#proyecto-bigssia) | Colaboré en el desarrollo y la arquitectura del CRM de Arca Oexdi. El flujo de WhatsApp está en producción y deriva la conversación a una persona cuando hace falta. El producto usa TypeScript, Hono, React y Cloudflare Workers. |
+| [Bigssia](https://00-web-cv.portafolio-sebastian.workers.dev/#proyecto-bigssia) | Diseño, arquitectura y desarrollo del CRM de Arca Oexdi, mi proyecto de emprendimiento. El flujo de WhatsApp está en producción y deriva la conversación a una persona cuando hace falta. El producto usa TypeScript, Hono, React y Cloudflare Workers. |
 | [Bóveda](https://00-web-cv.portafolio-sebastian.workers.dev/#proyecto-gestor-contrasenas) | Diseñé y desarrollé una aplicación personal para organizar mis credenciales. Uso Cloudflare Workers y Cloudflare Access. En el portafolio se pueden ver la pantalla de acceso y el panel con datos ficticios. |
-| [Portafolio web](https://00-web-cv.portafolio-sebastian.workers.dev/) | Construí mi hoja de vida web con Astro, TypeScript y CSS. Incluye una presentación 3D, temas claro y oscuro, pruebas del sitio estático y despliegue en Cloudflare. |
+| [Portafolio web](https://00-web-cv.portafolio-sebastian.workers.dev/) | Construí mi hoja de vida web con Astro, TypeScript y CSS. Incluye una presentación 3D con estilo de vidrio iridiscente, temas claro y oscuro, pruebas del sitio estático y despliegue en Cloudflare. |
 | [Arca Oexdi](https://arcaoexdi.com/) | Desarrollé y mantuve el sitio público. Configuré el despliegue continuo de GitHub a Hostinger y automaticé tareas de publicación de contenido. |
 
 También he desarrollado **flujos con n8n** para clasificar datos, generar contenido y atender consultas, integrando las APIs de Claude y OpenAI con webhooks. En **visión por computador** he hecho prototipos de detección y clasificación con OpenCV, Keras y Roboflow.
+
+## Experiencia
+
+| Periodo | Rol | Dónde |
+| --- | --- | --- |
+| Sep 2026 – hoy | Agente de Service Desk | SONDA · soporte a Cruz Verde (Chile): InvGate, CA Service Desk, SSH y diagnóstico de red |
+| 2024 – hoy | Fundador y desarrollador | Arca Oexdi · proyecto de emprendimiento (Bigssia, sitios web, automatizaciones con n8n) |
+| Ago 2024 – Ago 2026 | Desarrollador Senior | Aktituk S.A.S · full-stack, DevOps, integraciones y visión artificial |
+| Jul 2023 – Jul 2024 | Auxiliar administrativo y soporte TI | Hotel Isis Confort |
 
 ## Mi stack
 
@@ -34,7 +45,7 @@ También he desarrollado **flujos con n8n** para clasificar datos, generar conte
 - **Código y diagnóstico.** VS Code, Git, GitHub, Bash y terminal en Linux, Windows o WSL. Para una prueba local de un webhook, uso ngrok o el reenvío de puertos de VS Code.
 - **Diseño y coordinación.** Lucidchart y draw.io para diagramar flujos. ClickUp, Slack y Google Workspace para organizar y coordinar trabajo.
 - **Asistencia de desarrollo.** Claude Code, Codex, OpenCode y Google Antigravity para explorar soluciones, revisar cambios y documentar decisiones.
-- **Otras herramientas con las que he trabajado.** Angular, Bootstrap y WordPress para web. Supabase, Neon y Redis Cloud para datos. Stripe para pagos y Reenviar para correo. Canva, Filmora y OBS Studio para material visual y demos.
+- **Otras herramientas con las que he trabajado.** Angular, Bootstrap y WordPress para web. Supabase, Neon y Redis Cloud para datos. Stripe para pagos y Resend para correo. Canva, Filmora y OBS Studio para material visual y demos.
 
 ## Cómo trabajo
 
